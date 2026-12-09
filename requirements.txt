@@ -5,11 +5,11 @@
 mcp==1.30.0
 
 # HTTP Client
-httpx==0.28.1
+httpx==0.29.0
 
 # Data Validation
-pydantic==2.11.9
-pydantic-settings==2.10.1
+pydantic==2.14.4
+pydantic-settings==2.15.0
 
 # Development dependencies (optional)
 # Uncomment for development environment
